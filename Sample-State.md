@@ -13,16 +13,14 @@
     restaurants: {
       1: {
         id: 1,
-        ownerId: 13,
+        owner_id: 1,
         name: 'The Cibo',
         address: '20 W 38th Street',
         capacity: 55,
         website: 'http://www.the-cibo.com/‎'
-        stars: 4.3,
         price_range: '$7 - $25',
         city: 'New York',
         state: 'NY',
-        zipcode: '10018',
         phone_number: '(212) 933-4361',
         open_time: '5:00:00',
         close_time: '17:30:00',
