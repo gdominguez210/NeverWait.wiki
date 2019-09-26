@@ -25,7 +25,7 @@
         zipcode: '10018',
         phone_number: '(212) 933-4361',
         open_time: '5:00:00',
-        close_time: '5:30:00',
+        close_time: '17:30:00',
         reservation_ids: [1, 9, 21, 32],
         review_ids: [1, 2, 3],
         favorited_ids: [2, 9, 11]
