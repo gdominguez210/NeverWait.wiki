@@ -61,7 +61,7 @@
         value_rating: 4,
         noise_level: 2,
         recommend: true
-        body: 'Its food.'
+        body: 'I'm still alive after my meal, so that's all I can really ask for.'
       }
 
       // ..more reviews
