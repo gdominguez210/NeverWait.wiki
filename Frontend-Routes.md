@@ -1,19 +1,19 @@
 * `/`
- * Splash
+  * Splash
 * `/login`
- * SessionForm
+  * SessionForm
 * `/signup`
- * SessionForm
+  * SessionForm
 * `/users/:id`
- * UserShow
+  * UserShow
 * `/users/:id/reservations`
- * ReservationComponent
+  * ReservationComponent
 * `/users/:id/favorites`
- * FavoriteComponent
+  * FavoriteComponent
 * `/restaurants`
- * RestaurantIndex
+  * RestaurantIndex
 * `/restaurants/:restaurantId`
- * RestaurantShow
+  * RestaurantShow
 * `/restaurants/:restaurantId/reviews`
  * RestaurantReviews
 
