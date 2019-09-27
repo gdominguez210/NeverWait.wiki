@@ -20,9 +20,9 @@
 * `PATCH `/ `api/restaurants/:restaurant_id/reviews/:id`
 * `DELETE `/ `api/restaurants/:restaurant_id/reviews/:id`
 ### `Favorites`
-* `GET /` `api/favorites`
-* `POST /` `api/favorites`
-* `DELETE /` `api/favorites`
+* `GET /` `api/users/:id/favorites`
+* `POST /` `api/users/:id/favorites`
+* `DELETE /` `api/users/:id/favorites`
 ### `Reservations`
 * `GET /` `api/reservations`
 * `GET /` `api/reservations/:id`
