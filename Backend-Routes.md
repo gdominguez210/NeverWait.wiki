@@ -23,6 +23,7 @@
 * `GET /` `api/users/:id/favorites`
 * `POST /` `api/users/:id/favorites`
 * `DELETE /` `api/users/:id/favorites`
+
 ### `Reservations`
 * `GET /` `api/reservations`
 * `GET /` `api/reservations/:id`
