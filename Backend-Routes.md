@@ -22,7 +22,7 @@
 ### `Favorites`
 ### `Reservations`
 * `GET /` `api/reservations`
-* `GET /` `api/reservations/:id
+* `GET /` `api/reservations/:id`
 * `POST /` `api/restaurants/:restaurant_id/reservations`
 * `PATCH /` `api/reservations/:id`
 * `DELETE /` `api/reservations/:id`
