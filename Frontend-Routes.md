@@ -15,6 +15,6 @@
 * `/restaurants/:restaurantId`
   * RestaurantShow
 * `/restaurants/:restaurantId/reviews`
- * RestaurantReviews
+  * RestaurantReviews
 
 //not really sure what else I need here, kinda hard to visualize at this point.
