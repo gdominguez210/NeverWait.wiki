@@ -21,7 +21,7 @@
 * `DELETE `/ `api/restaurants/:restaurant_id/reviews/:id`
 ### `Favorites`
 ### `Reservations`
-* ``GET /` `api/reservations`
+* `GET /` `api/reservations`
 * `GET /` `api/reservations/:id
 * `POST /` `api/restaurants/:restaurant_id/reservations`
 * `PATCH /` `api/reservations/:id`
